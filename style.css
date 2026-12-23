@@ -201,3 +201,13 @@ x-ecu{position:relative}
 .francais ol{list-style:none;margin:0;padding:0}.francais li{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:16px}.francais li i{font-style:normal;color:var(--soft)}.francais b{font-variant-numeric:tabular-nums}
 .francais>div>a:not(.tous){display:block;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:12px}.francais small{display:block;color:var(--soft);font-size:14px;margin-bottom:6px}.francais a>span{display:flex;justify-content:space-between;gap:10px;font-size:16px;margin-top:5px}.francais .fr-article b{display:block;font:800 25px/1.08 var(--titre)}.francais>div>a:hover{color:var(--c)}.francais .tous{margin-top:auto}
 @media(max-width:1000px){.francais{grid-template-columns:minmax(0,1fr)}}
+/* Arrivée sur l'accueil : le ballon rebondit, les deux parquets s'ouvrent */
+.arrivee{display:none}.arrivee.joue{display:block;position:fixed;inset:0;z-index:99;overflow:hidden;pointer-events:none;--b:min(34vw,190px);animation:partir 0s 2.2s forwards}
+.arrivee i{position:absolute;top:0;bottom:0;width:50.1%;display:flex;align-items:center;font:900 min(15vw,190px)/1 var(--titre);letter-spacing:-.02em;padding:calc(var(--b)*.9) .09em 0}
+.arrivee i:nth-child(1){left:0;justify-content:flex-end;background:var(--bleu);color:#fff;animation:ouvrir-g .6s 1.45s cubic-bezier(.75,0,.2,1) forwards}
+.arrivee i:nth-child(2){right:0;background:var(--bois);color:#131418;animation:ouvrir-d .6s 1.45s cubic-bezier(.75,0,.2,1) forwards}
+.arrivee span{position:absolute;left:50%;top:50%;width:var(--b);height:var(--b);margin:calc(var(--b)*-.95) 0 0 calc(var(--b)*-.5);animation:rebond 1.25s both,filer .45s 1.45s cubic-bezier(.6,0,.9,.5) forwards}
+.arrivee img{display:block;width:100%;height:100%;animation:tourner 1.25s cubic-bezier(.2,.6,.3,1) both}
+@keyframes rebond{0%{transform:translateY(-85vh);animation-timing-function:cubic-bezier(.5,0,.9,.6)}36%{transform:none;animation-timing-function:cubic-bezier(.1,.5,.4,1)}56%{transform:translateY(-20vh);animation-timing-function:cubic-bezier(.6,0,.9,.5)}76%{transform:none;animation-timing-function:cubic-bezier(.1,.5,.4,1)}87%{transform:translateY(-5vh);animation-timing-function:cubic-bezier(.6,0,.9,.5)}100%{transform:none}}
+@keyframes tourner{from{transform:rotate(-300deg)}}@keyframes filer{to{transform:scale(2.4);opacity:0}}
+@keyframes ouvrir-g{to{transform:translateX(-101%)}}@keyframes ouvrir-d{to{transform:translateX(101%)}}@keyframes partir{to{visibility:hidden}}
