@@ -211,3 +211,11 @@ x-ecu{position:relative}
 @keyframes rebond{0%{transform:translateY(-85vh);animation-timing-function:cubic-bezier(.5,0,.9,.6)}36%{transform:none;animation-timing-function:cubic-bezier(.1,.5,.4,1)}56%{transform:translateY(-20vh);animation-timing-function:cubic-bezier(.6,0,.9,.5)}76%{transform:none;animation-timing-function:cubic-bezier(.1,.5,.4,1)}87%{transform:translateY(-5vh);animation-timing-function:cubic-bezier(.6,0,.9,.5)}100%{transform:none}}
 @keyframes tourner{from{transform:rotate(-300deg)}}@keyframes filer{to{transform:scale(2.4);opacity:0}}
 @keyframes ouvrir-g{to{transform:translateX(-101%)}}@keyframes ouvrir-d{to{transform:translateX(101%)}}@keyframes partir{to{visibility:hidden}}
+/* Flèches des résultats */
+.defile{position:relative}.defile button{position:absolute;top:50%;width:46px;height:46px;margin-top:-26px;padding:0;display:grid;place-items:center;border:0;border-radius:50%;background:var(--accent);color:#131418;cursor:pointer;box-shadow:0 2px 14px #000a;transition:transform .15s}
+.defile button[hidden]{display:none}.defile button:nth-of-type(1){left:12px}.defile button:nth-of-type(2){right:12px}.defile button:hover{transform:scale(1.1)}.defile button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.bande .suite{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:600;color:var(--accent);border-right:0}
+.fleche{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#131418;text-decoration:none;border-radius:99px;padding:12px 22px}.fleche svg{transition:transform .2s}.fleche:hover svg{transform:translateX(5px)}
+.defile{background:var(--carte);padding-inline:max(5vw,66px)}.defile .bande{padding-inline:0}.defile button:nth-of-type(1){left:calc(max(5vw,66px)/2 - 23px)}.defile button:nth-of-type(2){right:calc(max(5vw,66px)/2 - 23px)}
+@media(max-width:680px){.defile{padding-inline:50px}.defile button{width:40px;height:40px;margin-top:-23px}.defile button:nth-of-type(1){left:5px}.defile button:nth-of-type(2){right:5px}.defile .bande a{flex-basis:100%;scroll-snap-align:start}}
+.defile .bande a{scroll-snap-align:start}
