@@ -249,3 +249,13 @@ x-ecu{position:relative}
 .voir{margin-top:16px;padding:8px 0;min-height:44px;font:600 16px inherit;font-family:inherit;color:var(--c);background:none;border:0;text-decoration:underline;text-underline-offset:4px;cursor:pointer}.voir[hidden]{display:none}
 .invite{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:20px}.invite a{display:flex;flex-direction:column;gap:8px;height:100%;padding:20px;background:var(--carte);border-radius:8px;text-decoration:none}.invite small{color:var(--c);font-weight:600;font-size:15px}.invite b{font:800 28px/1.05 var(--titre)}.invite span{margin-top:auto;color:var(--c);text-decoration:underline;text-underline-offset:4px}
 .choix x-club{display:flex;align-items:center;gap:10px}.choix bdi{line-height:1.2;align-self:center}.a-voter{margin-bottom:64px}
+
+/* Scores en direct */
+#direct-menu::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#6b6e7a;margin-right:8px;vertical-align:.06em}
+#direct-menu.allume::before{background:#ff4b4b;animation:direct 1.6s ease-in-out infinite}
+@keyframes direct{50%{opacity:.35}}
+.matchs .etat{margin:8px 0 0;font-weight:600;font-size:16px}.en-jeu .etat{color:#ff7a7a}.en-jeu{box-shadow:inset 0 3px #ff4b4b}
+#direct .bloc:first-child{margin-top:32px}#direct .score,#direct-accueil .score{margin-top:12px}
+.bouge .score b{animation:score .9s ease-out}@keyframes score{0%{color:#fff;transform:scale(1.18)}}
+@media(prefers-reduced-motion:reduce){#direct-menu::before,.bouge .score b{animation:none!important}}
+.etat+.score span+span{margin-top:7px}
