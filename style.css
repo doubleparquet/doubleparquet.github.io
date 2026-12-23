@@ -219,3 +219,7 @@ x-ecu{position:relative}
 .defile{background:var(--carte);padding-inline:max(5vw,66px)}.defile .bande{padding-inline:0}.defile button:nth-of-type(1){left:calc(max(5vw,66px)/2 - 23px)}.defile button:nth-of-type(2){right:calc(max(5vw,66px)/2 - 23px)}
 @media(max-width:680px){.defile{padding-inline:50px}.defile button{width:40px;height:40px;margin-top:-23px}.defile button:nth-of-type(1){left:5px}.defile button:nth-of-type(2){right:5px}.defile .bande a{flex-basis:100%;scroll-snap-align:start}}
 .defile .bande a{scroll-snap-align:start}
+/* Visiteurs */
+.compte{list-style:none;padding:0;margin:0 0 24px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.compte li{background:var(--carte);border-top:6px solid var(--accent);border-radius:6px;padding:22px}.compte b{display:block;font:900 72px/1 var(--titre);color:var(--accent)}.compte span{color:var(--soft)}
+.lus{list-style:none;padding:0;margin:0}.lus li{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:12px 0;border-bottom:1px solid var(--line)}.lus b{font:800 28px/1 var(--titre);color:var(--accent)}
+@media(max-width:800px){.compte{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.compte li{padding:16px}.compte b{font-size:54px}}
