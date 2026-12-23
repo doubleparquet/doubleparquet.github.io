@@ -234,3 +234,7 @@ x-ecu{position:relative}
 .anciens{list-style:none;padding:0;margin:0}.anciens li{display:grid;grid-template-columns:180px 260px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}.anciens small,.anciens span{color:var(--soft);font-size:16px}.anciens a{font-weight:700}
 .soiree .cartons a{color:var(--ink);padding:8px 0 16px;grid-template-columns:72px 1fr}.soiree .cartons a::before{inset:auto auto 4px 0;height:6px;border-radius:3px}.soiree .cartons b{padding:0;color:var(--c)}.soiree .cartons small{color:var(--soft)}
 @media(max-width:900px){.soiree{grid-template-columns:minmax(0,1fr)}.mvp{padding:22px}.anciens li{grid-template-columns:minmax(0,1fr);gap:2px}}
+/* Pages d'actualité des championnats français */
+.affiche .alias{margin:0 0 clamp(20px,3vw,44px);font-weight:600;font-size:19px}.francais .alias{margin:-6px 0 0;color:var(--soft);font-size:15px}
+.a-la-une{margin-top:36px}.une-championnat{display:grid;grid-template-columns:3fr 2fr;gap:20px 48px;align-items:center}.une-championnat h2{font-size:clamp(40px,4.4vw,60px);line-height:.98}.une-championnat p{font-size:18px}
+@media(max-width:800px){.une-championnat{grid-template-columns:minmax(0,1fr)}}
