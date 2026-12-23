@@ -238,3 +238,14 @@ x-ecu{position:relative}
 .affiche .alias{margin:0 0 clamp(20px,3vw,44px);font-weight:600;font-size:19px}.francais .alias{margin:-6px 0 0;color:var(--soft);font-size:15px}
 .a-la-une{margin-top:36px}.une-championnat{display:grid;grid-template-columns:3fr 2fr;gap:20px 48px;align-items:center}.une-championnat h2{font-size:clamp(40px,4.4vw,60px);line-height:.98}.une-championnat p{font-size:18px}
 @media(max-width:800px){.une-championnat{grid-template-columns:minmax(0,1fr)}}
+/* Sondages */
+.sondage+.sondage{margin-top:56px}.sondage h3{font-size:clamp(26px,3vw,34px);margin-bottom:18px}
+.choix{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.choix button{width:100%;min-height:52px;padding:8px 12px;text-align:left;font:600 16px/1.2 inherit;font-family:inherit;color:inherit;background:var(--carte);border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.choix button:hover,.choix button:focus-visible{border-color:var(--c)}.choix button:disabled{opacity:.5;cursor:wait}
+.sondage.vote .choix{display:none}.etat{margin:16px 0 0;color:var(--soft)}.etat:empty{display:none}
+.bilan{list-style:none;margin:16px 0 0;padding:0;max-width:680px}.bilan[hidden]{display:none}.bilan li{display:grid;grid-template-columns:1fr auto;gap:8px 16px;align-items:center;padding:10px 0}
+.bilan i{grid-column:1/-1;height:6px;border-radius:3px;background:var(--c);opacity:.55}.bilan .mien i{opacity:1}.bilan .mien b{color:var(--c)}
+.voir{margin-top:16px;padding:8px 0;min-height:44px;font:600 16px inherit;font-family:inherit;color:var(--c);background:none;border:0;text-decoration:underline;text-underline-offset:4px;cursor:pointer}.voir[hidden]{display:none}
+.invite{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:20px}.invite a{display:flex;flex-direction:column;gap:8px;height:100%;padding:20px;background:var(--carte);border-radius:8px;text-decoration:none}.invite small{color:var(--c);font-weight:600;font-size:15px}.invite b{font:800 28px/1.05 var(--titre)}.invite span{margin-top:auto;color:var(--c);text-decoration:underline;text-underline-offset:4px}
+.choix x-club{display:flex;align-items:center;gap:10px}.choix bdi{line-height:1.2;align-self:center}.a-voter{margin-bottom:64px}
