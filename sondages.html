@@ -39,7 +39,7 @@ const ferme=()=>{q.classList.add("vote");voir.hidden=true;montre()};
 for(const b of choix)b.onclick=async()=>{for(const x of choix)x.disabled=true;etat.textContent="Envoi de ton vote…";try{if(!window.goatcounter||!goatcounter.url)throw 0;const r=await fetch(goatcounter.url({path:b.dataset.c,title:q.querySelector("h3").textContent+" "+b.querySelector("bdi").textContent,event:true}));if(!r.ok)throw 0;note(id,b.dataset.c);ferme()}catch(e){for(const x of choix)x.disabled=false;etat.textContent="Ton vote n’est pas parti. Si tu utilises un bloqueur de publicité, mets-le en pause sur ce site et réessaie."}};
 voir.onclick=montre;if(choix.some(b=>b.dataset.c==lu(id)))ferme()}})()</script>
 </main>
-<footer><div><span>© 2026 Double Parquet</span><a href="a-propos.html">À propos</a><a href="mentions-legales.html">Mentions légales</a><a href="visiteurs.html">Visiteurs</a></div></footer>
+<footer><div><span>© 2027 Double Parquet</span><a href="a-propos.html">À propos</a><a href="mentions-legales.html">Mentions légales</a><a href="visiteurs.html">Visiteurs</a></div></footer>
 <script data-goatcounter="https://doubleparquet.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="direct.js" data-racine=""></script>
 </body>
